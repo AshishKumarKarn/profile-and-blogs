@@ -1,5 +1,5 @@
-.clip { position: relative; border-radius: 26px; background: var(--teal); box-shadow: var(--slab) var(--edge, var(--coral-d)); }
-.clip video { display: block; width: 100%; height: auto; border-radius: 26px; }
+.clip { position: relative; border-radius: 16px; background: var(--teal); box-shadow: var(--slab) #0d3945; }
+.clip video { display: block; width: 100%; height: auto; border-radius: 16px; }
 .clip-toggle {
   position: absolute; right: 14px; bottom: 14px; width: 44px; height: 44px; padding: 12px;
   border: 0; border-radius: 50%; background: var(--ink); color: var(--cream); cursor: pointer; opacity: .75;

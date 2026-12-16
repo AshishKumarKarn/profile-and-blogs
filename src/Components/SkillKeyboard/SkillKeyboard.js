@@ -9,7 +9,7 @@ export default function SkillKeyboard() {
         {SKILLS.map((row) => (
           <div className="kb-row" key={row.group}>
             <h3 className="kb-group">{row.group}</h3>
-            <ul>{row.keys.map((k) => <li key={k} className={`key c-${row.color}`}><span>{k}</span></li>)}</ul>
+            <ul>{row.keys.map((k) => <li key={k} className="key c-cream"><span>{k}</span></li>)}</ul>
           </div>
         ))}
       </div>

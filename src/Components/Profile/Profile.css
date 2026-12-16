@@ -1,6 +1,6 @@
-.portrait { display: block; width: 100%; height: 480px; object-fit: cover; border-radius: 26px; box-shadow: var(--slab) var(--sky-d); }
+.portrait { display: block; width: 100%; height: 480px; object-fit: cover; border-radius: 16px; box-shadow: var(--slab) #0d3945; }
 .facts { margin: 0; }
-.facts > div { display: grid; grid-template-columns: 200px 1fr; padding: 22px 0; border-top: 2px solid var(--teal); }
-.facts dt { font: 800 24px var(--display); color: var(--gold); }
-.facts dd { margin: 0; font-size: 20px; }
+.facts > div { display: grid; grid-template-columns: 200px 1fr; padding: 18px 0; border-top: 2px solid var(--teal); }
+.facts dt { font: 600 20px var(--display); color: var(--gold); }
+.facts dd { margin: 0; font-size: 18px; }
 @media (max-width: 700px) { .facts > div { grid-template-columns: 1fr; } .portrait { height: 300px; } }

@@ -3,15 +3,16 @@
 .hero-text { position: relative; pointer-events: none; }
 .hero-text > * { max-width: 560px; }
 .hero-text a { pointer-events: auto; }
-.hero-text p { font-size: 20px; margin: 26px 0 34px; max-width: 480px; text-wrap: pretty; }
-.work + .work { margin-top: 110px; }
+.hero-text p { font-size: 19px; margin: 18px 0 32px; max-width: 480px; text-wrap: pretty; }
+.hero-text .hero-role { font-size: 23px; font-weight: 500; color: var(--gold); margin: 12px 0 0; }
+.work + .work { margin-top: 80px; }
 .work:nth-of-type(even) .work-clip { order: 2; }
-.work h3 { font-size: clamp(30px, 3.2vw, 44px); }
+.work h3 { font-size: clamp(24px, 2.3vw, 31px); }
 .projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
-.project { height: 100%; border-radius: 26px; background: var(--c); color: var(--ink); box-shadow: 0 16px 0 var(--cd); transform-style: preserve-3d; }
-.project img { display: block; width: calc(100% - 28px); height: 220px; object-fit: cover; border-radius: 18px; margin: 0 14px; transform: translateY(14px) translateZ(34px); }
+.project { height: 100%; border-radius: 16px; background: var(--night); box-shadow: 0 8px 0 #0a2a34; transform-style: preserve-3d; }
+.project img { display: block; width: calc(100% - 28px); height: 220px; object-fit: cover; border-radius: 10px; margin: 0 14px; transform: translateY(14px) translateZ(34px); }
 .project > div { padding: 40px 24px 30px; transform: translateZ(18px); }
-.project p { margin: 12px 0 0; font-weight: 500; }
+.project p { margin: 12px 0 0; }
 @media (max-width: 1000px) {
   .hero { display: block; padding: 120px 0 30px; min-height: 0; }
   .hero-scene { position: relative; top: 0; right: 0; width: 100%; height: clamp(320px, 50vh, 460px); }

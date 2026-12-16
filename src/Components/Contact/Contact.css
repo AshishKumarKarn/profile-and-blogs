@@ -1,9 +1,9 @@
-.mail { font: 800 clamp(22px, 2.6vw, 34px) var(--display); color: var(--gold); text-decoration-thickness: 3px; text-underline-offset: 6px; overflow-wrap: anywhere; }
+.mail { font: 600 clamp(21px, 2.2vw, 28px) var(--display); color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 6px; overflow-wrap: anywhere; }
 .places { display: flex; flex-wrap: wrap; gap: 18px; row-gap: 34px; margin: 0; padding: 0; list-style: none; }
 .places .key { flex: 1 1 150px; }
 .places a { text-decoration: none; border-radius: 14px; display: block; }
 .places .key span {
-  display: block; padding: 26px 10px 30px; text-align: center; font: 800 22px var(--display); color: var(--ink);
-  border-radius: 18px; background: var(--c); box-shadow: 0 14px 0 var(--cd); transition: transform .09s, box-shadow .09s;
+  display: block; padding: 18px 10px 20px; text-align: center; font: 600 19px var(--display); color: var(--ink);
+  border-radius: 10px; background: var(--c); box-shadow: 0 7px 0 var(--cd); transition: transform .09s, box-shadow .09s;
 }
-.places .key:hover span { transform: translateY(9px); box-shadow: 0 5px 0 var(--cd); }
+.places .key:hover span { transform: translateY(4px); box-shadow: 0 3px 0 var(--cd); }
