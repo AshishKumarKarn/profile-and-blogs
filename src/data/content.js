@@ -6,6 +6,7 @@ export const LINKS = {
   facebook: 'https://www.facebook.com/imanstupid/',
   instagram: 'https://www.instagram.com/karnashish/',
   twitter: 'https://twitter.com/ashishkumarkarn',
+  leetcode: 'https://leetcode.com/u/karnashish/',
   hackerearth: 'https://www.hackerearth.com/@ashishkumkarn',
   techgig: 'https://www.techgig.com/ashishkarn4',
 };

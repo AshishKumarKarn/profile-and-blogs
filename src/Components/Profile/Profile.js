@@ -9,7 +9,7 @@ const FACTS = [
   ['Current role', 'Staff Software Engineer, Edelman Financial Engines, Bengaluru'],
   ['Previously', 'BNY Mellon, JPMorgan Chase, Hitachi Vantara, Cognizant, TCS'],
   ['Education', 'B.Tech, Electronics and Communications, Netaji Subhash Engineering College, 2014'],
-  ['Competitions', 'Code Gladiator 2019 semifinalist on TechGig'],
+  ['Competitions', 'Code Gladiator 2019 semifinalist and All India Rank 627 on TechGig'],
   ['Problem solving', '1,000+ problems on LeetCode and 200+ on GeeksforGeeks'],
 ];
 
@@ -23,6 +23,7 @@ export default function Profile() {
           <p>Before this I led a development team at BNY Mellon, where I also coached engineers through code reviews and design walkthroughs. I worked on trade reporting at JPMorgan before that.</p>
           <div className="actions">
             <a className="btn" href={LINKS.linkedin}>LinkedIn</a>
+            <a className="btn ghost" href={LINKS.leetcode}>LeetCode</a>
             <a className="btn ghost" href={LINKS.hackerearth}>HackerEarth</a>
             <a className="btn ghost" href={LINKS.techgig}>TechGig</a>
           </div>
