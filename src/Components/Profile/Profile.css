@@ -1,25 +1,6 @@
-
-/* Change similar content-component for each component for different images and colors */
-.content-profile-1 {
-  text-align: left;
-  text-decoration-style: solid;
-  background-image:url("../../static/myself.jpg");
-  background-position: center top;
-  background-size: cover;/* Resize the background image to cover the entire container */
-  background-color: #cccccc; /* Used if the image is unavailable */
-  background-repeat: no-repeat;
-  padding: 1em;
-  border-radius: 20px;
-}
-
-@media (max-width: 1000px) {
-.content-profile-1{
-    font-size:smaller;
-    height:auto;
-    }
-}
-
-a{
-    text-decoration: none;
-    color:inherit;
-}
+.portrait { display: block; width: 100%; height: 480px; object-fit: cover; border-radius: 26px; box-shadow: var(--slab) var(--sky-d); }
+.facts { margin: 0; }
+.facts > div { display: grid; grid-template-columns: 200px 1fr; padding: 22px 0; border-top: 2px solid var(--teal); }
+.facts dt { font: 800 24px var(--display); color: var(--gold); }
+.facts dd { margin: 0; font-size: 20px; }
+@media (max-width: 700px) { .facts > div { grid-template-columns: 1fr; } .portrait { height: 300px; } }

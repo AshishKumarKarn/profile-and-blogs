@@ -1,0 +1,32 @@
+.career { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; }
+.stack-stage { --s: 290px; --h: 54px; --gap: 64px; height: 620px; display: grid; place-items: center; }
+.stack { position: relative; width: var(--s); height: var(--s); transform-style: preserve-3d; transform: translateY(150px) rotateX(58deg) rotateZ(-45deg); }
+.slab {
+  position: absolute; left: 0; top: 0; width: 100%; height: 100%; padding: 0; border: 0; cursor: pointer;
+  background: var(--c); transform-style: preserve-3d; transform: translateZ(calc(var(--i) * var(--gap)));
+  transition: transform .45s cubic-bezier(.3, 1.4, .5, 1), filter .2s; font: inherit; color: var(--ink);
+}
+.slab.on { transform: translate3d(58px, 58px, calc(var(--i) * var(--gap))); }
+.slab:hover:not(.on) { transform: translate3d(14px, 14px, calc(var(--i) * var(--gap))); }
+.slab:focus-visible { outline: 4px solid var(--cream); outline-offset: -8px; }
+.slab-front, .slab-side { position: absolute; display: flex; align-items: center; justify-content: center; font-family: var(--display); font-weight: 800; white-space: nowrap; }
+.slab-front { left: 0; top: 100%; width: 100%; height: var(--h); font-size: 25px; background: var(--c); transform-origin: top; transform: rotateX(-90deg); }
+.slab-side { right: 100%; top: 0; width: 100%; height: var(--h); font-size: 19px; background: var(--cd); transform-origin: top right; transform: rotateZ(-90deg) rotateX(-90deg); }
+/* the left face is seen from behind, so un-mirror its text */
+.slab-side span { transform: scaleX(-1); }
+.career-detail { min-height: 430px; display: flex; flex-direction: column; justify-content: center; }
+.career-detail h3 { font-size: clamp(30px, 3.4vw, 46px); margin: 0; }
+.career-detail p { margin: 14px 0 0; }
+.career-detail .career-years { color: var(--gold); font-weight: 700; margin: 0 0 6px; }
+.career-detail .career-role { font-weight: 700; font-size: 20px; margin-top: 6px; }
+.career-nav { display: flex; gap: 14px; margin-top: 28px; }
+@media (max-width: 900px) {
+  .career { grid-template-columns: 1fr; gap: 0; }
+  .stack-stage { --s: 200px; --h: 40px; --gap: 48px; height: 470px; }
+  .stack { transform: translateY(115px) rotateX(58deg) rotateZ(-45deg); }
+  .slab.on { transform: translate3d(26px, 26px, calc(var(--i) * var(--gap))); }
+  .slab-front { font-size: 18px; } .slab-side { font-size: 14px; }
+  /* the left face is seen from behind, so un-mirror its text */
+.slab-side span { transform: scaleX(-1); }
+.career-detail { justify-content: flex-start; }
+}

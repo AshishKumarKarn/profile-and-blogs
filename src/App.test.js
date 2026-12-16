@@ -2,8 +2,10 @@ import React from 'react';
 import { render } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+test('home page introduces Ashish and links to every page', () => {
+  window.scrollTo = () => {};
+  global.fetch = () => new Promise(() => {});
   const { getByText } = render(<App />);
-  const linkElement = getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(getByText(/stay up at market open/i)).toBeInTheDocument();
+  ['Profile', 'Blog', 'Contact'].forEach((name) => expect(getByText(name)).toBeInTheDocument());
 });

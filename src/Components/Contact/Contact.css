@@ -1,24 +1,9 @@
-a{
-    text-decoration: none;
+.mail { font: 800 clamp(22px, 2.6vw, 34px) var(--display); color: var(--gold); text-decoration-thickness: 3px; text-underline-offset: 6px; overflow-wrap: anywhere; }
+.places { display: flex; flex-wrap: wrap; gap: 18px; row-gap: 34px; margin: 0; padding: 0; list-style: none; }
+.places .key { flex: 1 1 150px; }
+.places a { text-decoration: none; border-radius: 14px; display: block; }
+.places .key span {
+  display: block; padding: 26px 10px 30px; text-align: center; font: 800 22px var(--display); color: var(--ink);
+  border-radius: 18px; background: var(--c); box-shadow: 0 14px 0 var(--cd); transition: transform .09s, box-shadow .09s;
 }
-
-.content-contact {
-  background-image:url("../../static/dark_mobile.jpg");
-  background-position: center top;
-  background-size: cover;/* Resize the background image to cover the entire container */
-  background-color: #afa8a8; /* Used if the image is unavailable */
-  height: 500px; /* You must set a specified height */
-  background-repeat: no-repeat;
-  padding: 1em;
-  border-radius: 20px;
- }
-
- .logo{
-   width:3%;
-   margin:35px 30px 0px 20px;
-   margin-left:0px;
- }
- .social{
-
-   display: inline-block;
- }
+.places .key:hover span { transform: translateY(9px); box-shadow: 0 5px 0 var(--cd); }

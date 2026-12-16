@@ -1,0 +1,4 @@
+.footer { background: var(--coral); color: var(--ink); margin-top: 130px; }
+.footer-in { padding-top: 80px; padding-bottom: 50px; }
+.footer h2 { max-width: 13em; margin-bottom: 32px; }
+.footer p { margin: 60px 0 0; font-weight: 500; }

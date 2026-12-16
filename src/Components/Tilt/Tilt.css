@@ -1,0 +1,3 @@
+.tilt { perspective: 1000px; }
+.tilt-body { height: 100%; transform-style: preserve-3d; transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .25s ease-out; }
+@media (prefers-reduced-motion: reduce) { .tilt-body { transform: none; } }

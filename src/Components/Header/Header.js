@@ -1,32 +1,18 @@
-import React, {useState,useEffect} from 'react';
-import { NavLink } from 'react-router-dom';
+import React from 'react';
+import { NavLink, Link } from 'react-router-dom';
 import './Header.css';
 
+const PAGES = [['/', 'Home'], ['/profile', 'Profile'], ['/blog', 'Blog'], ['/contact', 'Contact']];
 
 export default function Header() {
-    const [bgcolor,setBgcolor] = useState(null);
-    
-    const listenScrollEvent = e => {
-        if (window.scrollY > 20) {
-          setBgcolor('#252b29e3');
-     }else{
-          setBgcolor(null);
-     }
-    };
-    useEffect(() => {
-        window.addEventListener('scroll', listenScrollEvent);
-      
-        return () =>
-          window.removeEventListener('scroll', listenScrollEvent);
-      }, []);
-return (
-    <nav className="navwarapper" style={{backgroundColor:bgcolor}}>
-    <div/>
-    <NavLink className="navlink" to="/">Home</NavLink>
-    <NavLink className="navlink"  to="/profile">Profile</NavLink>
-    <NavLink className="navlink" to="/blog">Blog</NavLink>
-    <NavLink className="navlink" to="/contact">Contact</NavLink>
-    <div/>
-    </nav>
-    );
+  return (
+    <header className="nav">
+      <Link className="nav-name" to="/">Ashish Karn</Link>
+      <nav>
+        {PAGES.map(([to, label]) => (
+          <NavLink key={to} exact to={to} className="nav-link" activeClassName="on">{label}</NavLink>
+        ))}
+      </nav>
+    </header>
+  );
 }

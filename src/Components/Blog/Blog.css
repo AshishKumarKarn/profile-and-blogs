@@ -1,14 +1,1 @@
-
-/* Change similar content-component for each component for different images and colors */
-.content-blog-1 {
-  text-align: left;
-  text-decoration-style: solid;
-  background-image:url("../../static/dark_women.jpg");
-  background-position: center top;
-  background-size: cover;/* Resize the background image to cover the entire container */
-  background-color: #cccccc; /* Used if the image is unavailable */
-  height: 500px; /* You must set a specified height */
-  background-repeat: no-repeat;
-  padding: 1em;
-  border-radius: 20px;
-}
+.sketch { display: block; width: 100%; padding: 22px; border-radius: 26px; background: #fff; box-shadow: var(--slab) var(--coral-d); }
