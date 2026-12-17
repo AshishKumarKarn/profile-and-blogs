@@ -32,7 +32,7 @@ const WORK = [
   {
     title: 'AI agents in our development work', clip: agentsClip, poster: agentsPoster,
     label: 'Cartoon: a robot writes a pull request and the developer inspects it and stamps it approved',
-    text: 'Our team has internal MCP servers that connect Claude to Jira, Confluence, GitLab and our build and code quality tools. When someone picks up a ticket, they can open a session, pull in the ticket and its documentation, and work on the change in the right repository. They review the result themselves before raising a merge request. A teammate then reviews it with the help of an agent, and we also check by hand when there is business logic an agent could miss.',
+    text: 'Our organization has internal MCP servers that connect Claude to Jira, Confluence, GitLab and our build and code quality tools. When someone picks up a ticket, they can open a session, pull in the ticket and its documentation, and work on the change in the right repository. They review the result themselves before raising a merge request. A teammate then reviews it with the help of an agent, and we also check by hand when there is business logic an agent could miss.',
     more: 'We are now building a shared context layer across all our repositories, so that a new agent session starts with an accurate picture of how our services fit together.',
   },
 ];
