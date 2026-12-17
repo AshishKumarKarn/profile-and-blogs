@@ -30,9 +30,10 @@ const WORK = [
     text: 'This is my current work. I design the single sign-on and partner login flows, using OAuth 2.0, SAML 2.0 and JWT. Tokens are issued and validated by AWS Lambda functions backed by DynamoDB, for about 50,000 users a day.',
   },
   {
-    title: 'AI agents for ticket triage', clip: agentsClip, poster: agentsPoster,
+    title: 'AI agents in our development work', clip: agentsClip, poster: agentsPoster,
     label: 'Cartoon: a robot writes a pull request and the developer inspects it and stamps it approved',
-    text: 'We use agents to triage tickets and suggest routine fixes. An engineer still reviews and tests every change before it is merged, the same as any other pull request. It has cut the time we spend on triage.',
+    text: 'Our team has internal MCP servers that connect Claude to Jira, Confluence, GitLab and our build and code quality tools. When someone picks up a ticket, they can open a session, pull in the ticket and its documentation, and work on the change in the right repository. They review the result themselves before raising a merge request. A teammate then reviews it with the help of an agent, and we also check by hand when there is business logic an agent could miss.',
+    more: 'We are now building a shared context layer across all our repositories, so that a new agent session starts with an accurate picture of how our services fit together.',
   },
 ];
 
@@ -73,7 +74,7 @@ export default function Home() {
         {WORK.map((w) => (
           <article className="work two" key={w.title}>
             <div className="work-clip"><Clip src={w.clip} poster={w.poster} label={w.label} /></div>
-            <div><h3>{w.title}</h3><p>{w.text}</p></div>
+            <div><h3>{w.title}</h3><p>{w.text}</p>{w.more && <p>{w.more}</p>}</div>
           </article>
         ))}
       </section>
