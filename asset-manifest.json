@@ -1,8 +1,8 @@
 {
   "files": {
     "main.css": "/profile-and-blogs/static/css/main.f812df81.chunk.css",
-    "main.js": "/profile-and-blogs/static/js/main.196244bd.chunk.js",
-    "main.js.map": "/profile-and-blogs/static/js/main.196244bd.chunk.js.map",
+    "main.js": "/profile-and-blogs/static/js/main.4c8c2c2c.chunk.js",
+    "main.js.map": "/profile-and-blogs/static/js/main.4c8c2c2c.chunk.js.map",
     "runtime-main.js": "/profile-and-blogs/static/js/runtime-main.dbecc315.js",
     "runtime-main.js.map": "/profile-and-blogs/static/js/runtime-main.dbecc315.js.map",
     "static/js/2.a18d8816.chunk.js": "/profile-and-blogs/static/js/2.a18d8816.chunk.js",
@@ -12,7 +12,7 @@
     "static/js/4.f1b199fd.chunk.js": "/profile-and-blogs/static/js/4.f1b199fd.chunk.js",
     "static/js/4.f1b199fd.chunk.js.map": "/profile-and-blogs/static/js/4.f1b199fd.chunk.js.map",
     "index.html": "/profile-and-blogs/index.html",
-    "precache-manifest.22f3ac265b9c5171085490fa2ce739e5.js": "/profile-and-blogs/precache-manifest.22f3ac265b9c5171085490fa2ce739e5.js",
+    "precache-manifest.251931e5a5bc2ac2425736be32377768.js": "/profile-and-blogs/precache-manifest.251931e5a5bc2ac2425736be32377768.js",
     "service-worker.js": "/profile-and-blogs/service-worker.js",
     "static/css/main.f812df81.chunk.css.map": "/profile-and-blogs/static/css/main.f812df81.chunk.css.map",
     "static/js/2.a18d8816.chunk.js.LICENSE.txt": "/profile-and-blogs/static/js/2.a18d8816.chunk.js.LICENSE.txt",
@@ -35,6 +35,6 @@
     "static/js/runtime-main.dbecc315.js",
     "static/js/2.a18d8816.chunk.js",
     "static/css/main.f812df81.chunk.css",
-    "static/js/main.196244bd.chunk.js"
+    "static/js/main.4c8c2c2c.chunk.js"
   ]
 }
